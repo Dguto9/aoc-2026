@@ -11,5 +11,4 @@ Soln! ← (
 Part₁ ← Soln!⍖
 Part₂ ← Soln!⍏
 
-Part₁ Input
-Part₂ Input
+⊃Part₁ Part₂ Input
