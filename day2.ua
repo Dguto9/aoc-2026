@@ -2,10 +2,7 @@
 
 Input ← AoCGet 2026 2
 
-Dist ← ⨬(+6-|-)◡>
-
-Part₁ ← /+ ⧈(Dist) ⊗"roygbv"⊂@r
+Part₁ ← /+ ⧈(-⟜◿¯6-) ⊗"roygbv"⊂@r
 Part₂ ← Part₁ ⍜(⊗"rvbgyo")⍆
 
-Part₁ Input
-Part₂ Input
+⊃Part₁ Part₂ Input
