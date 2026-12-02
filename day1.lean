@@ -1,4 +1,4 @@
-def day := 1
+import AoCGet
 
 def get3(nums: List Nat) (ord: Nat -> Nat -> Bool) : Nat :=
   let counts := nums.eraseDups.map λ x ↦ (nums.count x,x)
@@ -6,8 +6,7 @@ def get3(nums: List Nat) (ord: Nat -> Nat -> Bool) : Nat :=
   (sorted.take 3).foldl .mul 1
 
 def main : IO Unit := do
-  let daystr := day.repr |> λ d ↦ if d.length==1 then "0"++d else d  
-  let input <- IO.FS.readFile <| System.FilePath.mk s!"/tmp/aoc-inputs/2026-{daystr}.txt"
-  let parsed := input.split Char.isWhitespace |>.toList.map String.Slice.toNat!
+  let input <- get_input 2026 1
+  let parsed := input.split Char.isWhitespace |>.toList.filterMap String.Slice.toNat? 
   IO.println s!"Part 1: {get3 parsed (!Nat.ble · ·)}"
   IO.println s!"Part 2: {get3 parsed Nat.ble}"
