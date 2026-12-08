@@ -2,18 +2,9 @@
 
 Input ← AoCGet 2026 8
 
-Input
-
-⊙∩⋕°$"Seed: _\nPassword start: _\nPassword length: _"
+Parse ← ⊙∩⋕°$"Seed: _\nPassword start: _\nPassword length: _"
 
 Part₁ ← ˜↙˜↘⊙-₁◌⍢(⟜(˜⊂⇌⊸(↙⟜(↘-₁)))+₁|⋅(>⊙+⧻)) 0
+Part₂ ← ≡⌟(⊏-1⊸⍢(+◌⟜₂(˜-˜(+÷₂×⊸+₁⊙⧻))⤙⤚(⌈÷₂-₁√+₁×₈˜-⊙⧻)|≤⊙⧻)) ⤚⋅(++1e14⊙⇡)
 
-FindGroup ← ÷₂-₁√+₁×₈-8
-
-ToFirstElem ← +8÷₂×⊸+₁
-
-Get ← (
-  ⊏ -1 ⍢(+⊃(˜-ToFirstElem⌈)(⌈)⊸FindGroup|≤⊙⧻)
-)
-
-≡⌟Get +100000000001241⇡16
+⊃Part₁ Part₂ Parse Input
